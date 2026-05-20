@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>André DA MOTA – Développeur FullStack</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-logo">
+            <div class="nav-brand">
+                <span>Développeur FullStack</span>
+                <span>André da mota</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">Qui-suis-je ?</a></li>
+            <li><a href="#projets">Mes Projets</a></li>
+            <li><a href="#contact" class="nav-cta">Me contacter</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <div class="hero-left-content">
+                <h1 class="hero-title">Bienvenue sur<br><span>mon portfolio !</span></h1>
+                <div class="hero-subtitle">Je suis développeur en recherche d'alternance</div>
+                <p class="hero-desc">
+                    Ici, vous pouvez retrouver certains de mes projets de formation et projets personnels.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projets" class="btn-primary">Voir les projets</a>
+                    <a href="#about" class="btn-ghost">Qui-suis-je ?</a>
+                </div>
+            </div>
+        </div>
+         <div class="hero-right">
+            <img src="/assets/lignes-code.png" alt="lignes de code">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" style="padding: 120px 60px;">
+        <div class="about">
+            <div class="about-visual">
+                <div class="about-img-wrap">
+                    <img class="about-img about-img--top" src="/assets/photo-portfolio.webp" alt="Photo de Profil">
+                </div>
+            </div>
+            <div class="about-text">
+                <div class="section-eyebrow">André DA MOTA</div>
+                <h2 class="section-title">Qui-suis-je ?</h2>
+                <p>
+                    Développeur web passionné par les technologies, je suis inscrit au Bachelor Développeur Fullstack à
+                    l'EPSI Grenoble pour la rentrée 2026 et je recherche une alternance pour mettre en pratique mes
+                    compétences et contribuer concrètement à des projets web au sein d'une équipe.
+                </p>
+                <p>Mon parcours est marqué par la curiosité et l'adaptabilité : après un bac pro Systèmes Numériques et
+                    une licence en Arts du Spectacle, j'ai choisi de me tourner vers le développement web, un domaine
+                    qui me permet de mêler créativité, logique et innovation technologique.
+                </p>
+                <p>En dehors du code, je nourris ma créativité à travers le cinéma, la photographie et les jeux vidéo.
+                    Ces centres d'intérêt enrichissent ma vision du développement et m'inspirent dans la création de
+                    solutions numériques efficaces et esthétiques.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJET -->
+    <section class="projet-section" id="projets">
+        <div class="projet-header">
+            <h2 class="section-title" style="color:white;">Mes Projets</h2>
+            <p>Retrouvez ici mes projets en divers langage de programmation :</p>
+        </div>
+    </section>
+
+    <!-- MES PROJETS -->
+    <section id="projet-le-coin-comics" style="padding: 0; background: var(--offwhite);">
+        <div class="projet-body">
+            <div class="projet-photo-col">
+                <div class="projet-photo-wrap">
+                    <img src="/assets/le-coin-comics.png" alt="Le Coin Comics">
+                </div>
+            </div>
+            <div class="projet-text-col">
+                <p class="projet-intro"><strong>Le Coin Comics</strong> — HTML/CSS</p>
+                <p>Le Coin Comics est le premier projet web que j'ai réalisé dans le cadre de ma formation DWWM chez
+                    Nepsod. Il s'agit d'un site vitrine fictif pour une boutique de bandes dessinées basée à Grenoble,
+                    conçu entièrement en HTML et CSS sans framework ni JavaScript. Ce projet a constitué mon premier
+                    contact avec le développement web front-end.</p>
+                <p>L'objectif était de mettre en pratique les fondamentaux du web appris en formation : structurer des
+                    pages avec des balises HTML, appliquer des styles visuels cohérents avec CSS, et aboutir à un rendu
+                    professionnel déployé en ligne.</p>
+                <p>Le site est adapté aux différentes tailles. Les breakpoints sont : ≥ 1024px (Desktop), 1023px
+                    (Tablette), &lt; 768px (Mobile).</p>
+                <p>Ce projet étant en HTML/CSS, le lien de chaque BD ainsi que le lien des différents éditeurs
+                    redirigent vers la même page.</p>
+                <a href="https://lecoincomics.netlify.app">Voir Le Coin Comics</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projet-videogeddon" style="padding: 0; background: var(--beige);">
+        <div class="projet-body">
+            <div class="projet-photo-col">
+                <div class="projet-photo-wrap">
+                    <img src="/assets/videogeddon.png" alt="Videogeddon">
+                </div>
+            </div>
+            <div class="projet-text-col">
+                <p class="projet-intro"><strong>Videogeddon</strong> — HTML/CSS, JavaScript</p>
+                <p>Videogeddon est mon deuxième projet de formation. Il s'agit d'une application web de mini-jeux avec
+                    un design retro arcade, développée en JavaScript (sans framework ni librairie). Le site regroupe
+                    trois jeux auxquels l'utilisateur peut accéder depuis un menu principal ou en lançant un jeu
+                    aléatoirement.</p>
+                <p>Ce projet représente mon premier contact avec JavaScript. Après avoir maîtrisé HTML/CSS, JavaScript
+                    m'a permis d'introduire de l'interactivité côté client : manipulation du DOM, gestion des
+                    événements, logique de jeu, et programmation orientée objet. Chacun des trois jeux a été réalisé
+                    comme un projet de formation indépendant avant d'être regroupé sous l'interface Videogeddon.</p>
+                <p>L'objectif était de créer un portail de mini-jeux accessible depuis un navigateur, sans installation
+                    requise.</p>
+                <a href="https://videogeddon-applidejeux.netlify.app/">Voir Videogeddon</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projet-luxury-auto" style="padding: 0; background: var(--offwhite);">
+        <div class="projet-body">
+            <div class="projet-photo-col">
+                <div class="projet-photo-wrap">
+                    <img src="/assets/luxury-auto.png" alt="Luxury Auto">
+                </div>
+            </div>
+            <div class="projet-text-col">
+                <p class="projet-intro"><strong>Luxury Auto</strong> — PHP, MySQL, HTML/CSS</p>
+                <p>Luxury Auto est un projet personnel. Il s'agit d'un site catalogue de véhicules permettant de
+                    consulter les caractéristiques techniques de plusieurs voitures issues d'une base de données
+                    relationnelle MySQL.</p>
+                <p>L'idée de créer un catalogue automobile est née de mon intérêt personnel pour les voitures. J'ai
+                    voulu concevoir un outil pratique permettant à n'importe quel utilisateur de rechercher, filtrer et
+                    consulter les spécifications détaillées d'un véhicule (moteur, puissance, consommation, dimensions,
+                    prix, couleurs disponibles, etc.) en quelques clics.</p>
+                <p>L'objectif du projet était de créer un site web dynamique permettant à un visiteur de parcourir un
+                    catalogue de plusieurs voitures présentées sous forme de cartes visuelles avec photo, filtrer les
+                    voitures selon 5 critères : fabricant, modèle, année, type de carrosserie, transmission,
+                    accéder à une page de détail : fiche technique, couleurs disponibles, description,
+                    suggestions de modèles du même fabricant.</p>
+                <p>J'ai utilisé une base de données MySQL, avec WampServer.</p>
+                <a href="https://luxury-auto.infinityfree.me/">Voir Luxury Auto</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projet-helldivers" style="padding: 0; background: var(--beige);">
+        <div class="projet-body">
+            <div class="projet-photo-col">
+                <div class="projet-photo-wrap">
+                    <img src="/assets/dashboard-helldivers.png" alt="Dashboard Helldivers2">
+                </div>
+            </div>
+            <div class="projet-text-col">
+                <p class="projet-intro"><strong>Helldivers 2 Dashboard</strong> — React, Next.js, TypeScript,
+                    Tailwind CSS</p>
+                <p>Helldivers 2 War Dashboard est mon projet personnel le plus récent, et le plus avancé techniquement.
+                    Il s'agit d'une application web fan-made qui affiche en temps réel l'état de la guerre galactique du
+                    jeu vidéo Helldivers 2, en consommant une API communautaire publique (api.helldivers2.dev). Le
+                    tableau de bord présente les campagnes de libération et de défense actives, les statistiques
+                    globales de guerre, et le nombre de joueurs connectés par planète.</p>
+                <p>C'est mon premier projet en React et TypeScript, avec une architecture moderne basée sur Next.js,
+                    Tailwind CSS pour le style, et SWR pour la gestion des données asynchrones avec rafraîchissement
+                    automatique.</p>
+                <p>L'application doit permettre à un joueur de Helldivers 2 de consulter en un coup d'œil l'état de la
+                    guerre galactique sans quitter son navigateur. Les besoins principaux sont d'afficher les
+                    statistiques globales de la guerre : joueurs actifs, missions réussies/échouées,
+                    taux de succès, lister toutes les campagnes actives (libération et défense) avec leurs informations
+                    essentielles, distinguer visuellement les campagnes de défense (bordure orange) des libérations,
+                    afficher la progression de libération ou d'invasion sous forme de barre visuelle, trier les
+                    campagnes : défenses en premier, puis par nombre de joueurs décroissant, actualiser les données
+                    automatiquement toutes les 10 secondes sans rechargement de page, afficher le temps restant avant
+                    libération ou fin de défense pour chaque planète.</p>
+                <a href="https://helldivers2-dashboard-fanmade.netlify.app/">Voir Dashboard Helldivers</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="projet-section" id="projets-a-venir">
+        <div class="projet-header">
+            <h2 class="section-title" style="color:white;">D'autres projets à venir...</h2>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="cta-section" id="contact">
+        <div class="cta-text">
+            <div class="section-eyebrow">Me contacter</div>
+            <h2 class="section-title">Comment me contacter ?</h2>
+        </div>
+        <div class="contact_details">
+            <h2>Mes coordonnées :</h2>
+            <p>Grenoble, Saint-Martin-d'Hères 38400</p>
+            <p>Mon email : <a href="mailto:a.damota.dw@gmail.com">andredamota.09@gmail.com</a></p>
+            <p>Mon numéro de téléphone : 07 82 50 99 62</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <div class="footer-logo-text">
+                        <span class="f-small">Développeur FullStack</span>
+                        <span class="f-big">André DA MOTA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-rights">
+                <p>© 2026 Portfolio Développeur FullStack — André DA MOTA</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
